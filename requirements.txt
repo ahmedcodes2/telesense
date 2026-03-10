@@ -1,4 +1,5 @@
 django
 djangorestframework
 markdown
-django-filters
+pytest
+pytest-django
